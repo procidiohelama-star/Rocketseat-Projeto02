@@ -1,48 +1,86 @@
-**🚀 Tecnologias Utilizadas**
-O projeto foi desenvolvido utilizando as tecnologias fundamentais do desenvolvimento web (Vanilla Stack):
+# 💱 Conversor de Moedas
 
-HTML5: Estruturação semântica do formulário e exibição de resultados.
+## 🚀 Tecnologias Utilizadas
+O projeto foi desenvolvido utilizando as tecnologias fundamentais do desenvolvimento web (**Vanilla Stack**):
 
-CSS3: Estilização personalizada, incluindo o uso de variáveis, flexbox e transições para uma melhor experiência do usuário.
+- **HTML5**  
+  Estruturação semântica do formulário e exibição de resultados.
 
-JavaScript (ES6+): Lógica de conversão, manipulação de DOM, validação de inputs via Regex e formatação de moeda local.
+- **CSS3**  
+  Estilização personalizada, incluindo:
+  - Variáveis CSS
+  - Flexbox
+  - Transições  
+  Tudo pensado para melhorar a experiência do usuário.
 
-**🛠️ Funcionalidades**
-Validação de Input: O campo de valor aceita apenas números, removendo automaticamente qualquer caractere não numérico enquanto o usuário digita.
+- **JavaScript (ES6+)**  
+  Responsável por:
+  - Lógica de conversão
+  - Manipulação do DOM
+  - Validação de inputs via Regex
+  - Formatação de moeda local
 
-Conversão Dinâmica: Calcula o valor convertido com base na moeda selecionada no menu suspenso.
+---
 
-Formatação BRL: Exibe o resultado formatado de acordo com os padrões monetários brasileiros (pt-BR).
+## 🛠️ Funcionalidades
 
-Interface Responsiva: Exibição elegante do resultado através de um rodapé que aparece somente após a conversão.
+- ✅ **Validação de Input**  
+  O campo aceita apenas números, removendo automaticamente caracteres inválidos durante a digitação.
 
-**📖 Como Funciona**
+- 🔄 **Conversão Dinâmica**  
+  Calcula o valor convertido com base na moeda selecionada.
+
+- 🇧🇷 **Formatação BRL**  
+  Resultado exibido no padrão monetário brasileiro (`pt-BR`).
+
+- 📱 **Interface Responsiva**  
+  O resultado aparece em um rodapé elegante somente após a conversão.
+
+---
+
+## 📖 Como Funciona
+
 A aplicação utiliza taxas fixas para o cálculo:
 
-USD (Dólar Americano): 5.25
+- 💵 **USD (Dólar Americano):** 5.25  
+- 💶 **EUR (Euro):** 6.02  
+- 💷 **GBP (Libra Esterlina):** 6.95  
 
-EUR (Euro): 6.02
+Ao clicar no botão **"Converter em reais"**:
 
-GBP (Libra Esterlina): 6.95
+1. O envio do formulário é interceptado
 
-Ao clicar no botão "Converter em reais", o formulário intercepta o envio, realiza o cálculo matemático (valor * taxa) e atualiza o conteúdo do rodapé com a descrição da cotação e o valor final.
+2. O cálculo é realizado:
+    valor * taxa
 
-**💻 Como Rodar o Projeto**
-Para visualizar o projeto localmente, siga os passos abaixo:
+3. O rodapé é atualizado com:
+- Descrição da cotação
+- Valor convertido formatado
 
-Certifique-se de que todos os arquivos (index.html, styles.css, scripts.js) e a pasta de imagens (img/) estejam no mesmo diretório.
+---
 
-Abra o arquivo index.html em qualquer navegador web moderno.
+## 💻 Como Rodar o Projeto
 
-Digite o valor desejado no campo "Valor".
+Siga os passos abaixo para executar localmente:
 
-Selecione a moeda de origem.
+1. Certifique-se de que os arquivos estejam organizados assim:
+- `index.html`
+- `styles.css`
+- `scripts.js`
+- pasta `img/`
 
-Clique em Converter em reais.
+2. Abra o arquivo `index.html` em um navegador
 
+3. Utilize a aplicação:
+- Digite o valor no campo **"Valor"**
+- Selecione a moeda de origem
+- Clique em **"Converter em reais"**
 
+---
 
-├── index.html    # Estrutura da página e formulário
-├── styles.css     # Estilização e layout
-├── scripts.js     # Lógica de programação e conversão
-└── img/           # Ativos visuais (Logotipo e ícones)
+## 📁 Estrutura do Projeto
+├── index.html # Estrutura da página e formulário
+├── styles.css # Estilização e layout
+├── scripts.js # Lógica de programação e conversão
+└── img/ # Ativos visuais (logotipo e ícones)
+
