@@ -79,8 +79,9 @@ Siga os passos abaixo para executar localmente:
 ---
 
 ## 📁 Estrutura do Projeto
-├── index.html # Estrutura da página e formulário
-├── styles.css # Estilização e layout
-├── scripts.js # Lógica de programação e conversão
-└── img/ # Ativos visuais (logotipo e ícones)
+    ├── index.html # Estrutura da página e formulário
+    ├── styles.css # Estilização e layout
+    ├── scripts.js # Lógica de programação e conversão
+    └── img/ # Ativos visuais (logotipo e ícones)
+
 
